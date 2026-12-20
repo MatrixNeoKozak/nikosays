@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "com.example.counter",
+  "name": "NikoSays",
+  "version": "1.1.4",
+  "description": "Now you can talk like Niko.",
+  "author": {
+    "name": "Matrix"
+  },
+  "license": "MIT",
+  "compat": {
+    "freshgram": ">=7.0.0 <8.0.0",
+    "api": 7
+  },
+  "runtime": {
+    "kind": "wasm",
+    "module": "nikosays.wasm",
+    "language": "rust"
+  },
+  "permissions": {
+    "required": [
+      {
+        "id": "messages.read",
+        "reason": "Read your messages"
+      },
+      {
+        "id": "storage.private",
+        "reason": "Doljno bilo v izbrannom vorkati, ni chiot nevork"
+      },
+      {
+        "id": "messages.edit",
+        "reason": "Rewrites a message with [[parameters]] into its final form."
+      }
+    ]
+  },
+  "contributes": {
+    "events": [
+      "message.new"
+    ]
+  }
+}

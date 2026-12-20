@@ -1,0 +1,18 @@
+[package]
+name = "nikosays"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+freshgram = { path = "/home/kozak/Projects/freshGram/Telegram/plugins_sdk/rust" }
+png = "0.18.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+strip = true
+
